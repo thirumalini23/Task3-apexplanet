@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h1>General Knowledge Quiz</h1>
+
+    <div id="quizBox">
+      <p class="question-count">Question <span id="questionNumber">1</span> of <span id="totalQuestions">5</span></p>
+      <h2 id="questionText"></h2>
+      <div id="optionsContainer"></div>
+      <button id="nextBtn">Next</button>
+    </div>
+
+    <div id="resultBox" class="hidden">
+      <h2>Quiz Complete!</h2>
+      <p id="scoreText"></p>
+      <button id="restartBtn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
